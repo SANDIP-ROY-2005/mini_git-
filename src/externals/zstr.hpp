@@ -1,7 +1,4 @@
-//---------------------------------------------------------
-// Copyright 2015 Ontario Institute for Cancer Research
-// Written by Matei David (matei@cs.toronto.edu)
-//---------------------------------------------------------
+ --------------------------------------------------
 
 // Reference:
 // http://stackoverflow.com/questions/14086417/how-to-write-custom-input-stream-in-c

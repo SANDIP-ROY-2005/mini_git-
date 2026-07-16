@@ -16,7 +16,7 @@ int handle_write_tree(int argc, char *argv[])
 {
   if (argc < 2)
   {
-    cerr << "usage: mog write-tree" << endl;
+    cerr << "usage: minigit write-tree" << endl;
     return EXIT_FAILURE;
   }
 

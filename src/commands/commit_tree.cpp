@@ -13,12 +13,12 @@
 
 using namespace std;
 
-// mog commit-tree <tree_sha> (-p <parent_sha>)[optional] -m <message>
+// minigit commit-tree <tree_sha> (-p <parent_sha>)[optional] -m <message>
 int handle_commit_tree(int argc, char *argv[])
 {
   if (argc < 5)
   {
-    cerr << "usage: mog commit-tree <tree_sha> (-p <parent_sha>)[optional] -m <message>" << endl;
+    cerr << "usage: minigit commit-tree <tree_sha> (-p <parent_sha>)[optional] -m <message>" << endl;
     return EXIT_FAILURE;
   }
 
