@@ -38,7 +38,7 @@ The codebase is a single executable built from `src/`, dispatched by command nam
 
 ```sh
 git clone <this-repo-url>
-cd bhvh
+cd mini git
 ```
 
 ### 2. Set up vcpkg (if not already installed)
